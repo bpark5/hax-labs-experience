@@ -12,7 +12,7 @@
 <published>true</published>
 <hideInMenu>false</hideInMenu>
 <created>1797346877</created>
-<updated>1797352301</updated>
+<updated>1797353727</updated>
 <files>
 </files>
 <overridePathauto>false</overridePathauto>
@@ -25,16 +25,21 @@
 </images>
 </metadata>
 <content><![CDATA[
-<p>Toward the end of the semester, we began exploring passkey as an alternative to tradiontional password-based authentication.</p>
+<p>Toward the end of the semestf]er, we began exploring passkeys as an alternative to tradtional password-based authentication.</p>
 <p>This introduced me to WebAuthn and the use of public-key cryptography for authentication. Unlike password authentication, passkeys use cryptographic credentials to verify a user's identity without requiring a password.&nbsp;</p>
 <p>I began experimenting with a passkey demo to better understand how the authentication process worked before exploring how this could be incorporated into our authentication workflow and HAX's initial login screen. This gave me an opportunity&nbsp; to build upon the authentication and authorization concepts I had worked with throughout the semester while learning about more modern approaches to securing user accounts.&nbsp;</p>
-<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Next Steps</h2>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--761062470">Next Steps</h2>
 <p>Several aspects of this are still being developed, such as:</p>
 <ul><li>Continuing the integration of passkey authentication<br></li>
+
 <li>Integrating the authentication component into HAX<br></li>
+
 <li>Continuing to refine the authorization workflow<br></li>
+
 <li>Performing additional security and functionality testing<br></li>
+
 <li>Addressing issues found throughout integration<br></li>
+
 </ul>
 <p>While this project isn't fully implemented, the work I completed established a foundation for continued development of the mechanisms within the HAX ecosystem.</p>
 ]]></content>

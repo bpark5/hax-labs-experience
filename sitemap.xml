@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience</loc>
-    <lastmod>2026-12-15T16:17:11.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience</loc>
+    <lastmod>2026-12-15T16:52:34.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification</loc>
-    <lastmod>2026-12-15T15:39:10.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification</loc>
+    <lastmod>2026-12-15T16:52:51.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design</loc>
-    <lastmod>2026-12-15T16:48:42.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design</loc>
+    <lastmod>2026-12-15T16:53:34.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation</loc>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation</loc>
     <lastmod>2026-12-15T16:00:32.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component</loc>
-    <lastmod>2026-12-15T16:32:18.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component</loc>
+    <lastmod>2026-12-15T16:54:40.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement</loc>
-    <lastmod>2026-12-15T16:24:19.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement</loc>
+    <lastmod>2026-12-15T16:54:55.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps</loc>
-    <lastmod>2026-12-15T16:31:41.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps</loc>
+    <lastmod>2026-12-15T16:55:27.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection</loc>
-    <lastmod>2026-12-15T16:40:58.000Z</lastmod>
+    <loc>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection</loc>
+    <lastmod>2026-12-15T16:55:45.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

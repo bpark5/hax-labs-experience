@@ -2,67 +2,67 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>hax-labs-experience</title>
-    <link>/app/278239a1c082668d/_sites/hax-labs-experience/</link>
+    <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/</link>
     <description>Daily Roast, a coffee blog about beans, brewing and the places we drink it.</description>
-    <copyright>Copyright (C) 2026 /app/278239a1c082668d/_sites/hax-labs-experience</copyright>
+    <copyright>Copyright (C) 2026 /app/048cc65b1f03e269/_sites/hax-labs-experience</copyright>
     <language>en-US</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:48:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:55:45 GMT</lastBuildDate>
     <generator>HAXcms</generator>
-    <atom:link href="/app/278239a1c082668d/_sites/hax-labs-experience/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="/app/048cc65b1f03e269/_sites/hax-labs-experience/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>My HAX Lab Experience</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience</link>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience</link>
       <description>Fall 2026 | Junior Security Researcher/Developer Brandon Park | Cybersecurity Analytics and Operations | Penn State During the Fall 2026 semester, I had the opportunity to work as a Junior Security Researcher/Developer with HAX Labs at Penn State. My goal entering the internship was to gain experience applying cybersecurity concepts to a real-world application and expanding my knowledge.&amp;nbsp; Throughout the semester, I worked with other members of the HAX team to research, design, develop, a...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience</guid>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Research &amp; Problem Identification</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification</link>
-      <description>The main project I worked on throughout the semester involved developing and additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites. While this functionality allows users to customize their websites, it also introduces additional security issues. Our goal was to make a mechanism that would require users to verify their identity again before performing certain sensitive ...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification</guid>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification</link>
+      <description>The main project I worked on throughout the semester involved developing an additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites. While this functionality allows users to customize their websites, it also introduces additional security issues. Our goal was to make a mechanism that would require users to verify their identity again before performing certain sensitive o...</description>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Authorization Workflow Design</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design</link>
-      <description>After researching exisiting security protocols, we began designing an additional authorization workflow for privileged operations. Our solution involved using a short-lived, nonce-based authorization mechanism. Following additional user authentication (like entering a password), a temporary authentication token would allow the user to perform a sensitive operation in a limited amomumt of time.&amp;nbsp; A large portion of this stage involved creating workflow diagrams to map out how the informati...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design</guid>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design</link>
+      <description>After researching existing security protocols, we began designing an additional authorization workflow for privileged operations. Our solution involved using a short-lived, nonce-based authorization mechanism. Following additional user authentication (like entering a password), a temporary authorization token would allow the user to perform a sensitive operation in a limited amount of time.&amp;nbsp; A large portion of this stage involved creating workflow diagrams to map out how the information ...</description>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Backend Implementation</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation</link>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation</link>
       <description>Once we had our initial designed and workflow established, we began working out our solution into code. Much of this process involved developing and modifying API endpoints to support the generation and validation of short-lived tokens. We also worked with encrypted timestamps and expiration logic to establish a small window in which sensitive operations could occur. One of the more challenging aspects of this stage was figuring out how our proposed solution would interact with the existing H...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation</guid>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Authentication Component</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component</link>
-      <description>In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations. Using JavaScript and HAX components, we began developing a reusable web component named haxcms-settings-panel. The component was initially designed independently of the larger application, which allowed us to test and refine its functionality before me implemented it. Throughout the development process, ...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component</guid>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component</link>
+      <description>In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations. Using JavaScript and HAX components, we began developing a reusable web component named haxcms-settings-panel. The component was initially designed independently of the larger application, which allowed us to test and refine its functionality before we implemented it. Throughout the development process, ...</description>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Testing &amp; Refinement</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement</link>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement</link>
       <description>As development continued, testing became increasingly important. We needed to evaluate not only whether our implementations functioned as intended, but also how they responded to unexpected inputs and user behaviors. I utilized OpenAI Codex to assist in generating and expanding an automated testing suite containing approximately 1,400 negative security test cases. I directed the testing process by identifying areas that needed to be evaluated, running the automated tests, reviewing the result...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement</guid>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Passkeys &amp; Next Steps</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps</link>
-      <description>Toward the end of the semester, we began exploring passkey as an alternative to tradiontional password-based authentication. This introduced me to WebAuthn and the use of public-key cryptography for authentication. Unlike password authentication, passkeys use cryptographic credentials to verify a user&apos;s identity without requiring a password.&amp;nbsp; I began experimenting with a passkey demo to better understand how the authentication process worked before exploring how this could be incorporate...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps</guid>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps</link>
+      <description>Toward the end of the semestf]er, we began exploring passkeys as an alternative to tradtional password-based authentication. This introduced me to WebAuthn and the use of public-key cryptography for authentication. Unlike password authentication, passkeys use cryptographic credentials to verify a user&apos;s identity without requiring a password.&amp;nbsp; I began experimenting with a passkey demo to better understand how the authentication process worked before exploring how this could be incorporate...</description>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
     <item>
       <title>Personal Reflection</title>
-      <link>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection</link>
+      <link>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection</link>
       <description>One of my biggest takeaways from my experience with HAX Lab was gaining a better understanding of cybersecurity from a developer&apos;s perspective. Throughout my cybersecurity coursework, I have mainly focused on identifying vulnerabilities, analyzing attacks, and recommending security controls. This internship allowed me to approach these concepts from a new perspective by going through the research, design, implementation, and testing of a new concept. Going into the internship, I didn&apos;t have m...</description>
-      <guid>/app/278239a1c082668d/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection</guid>
+      <guid>/app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection</guid>
       <pubDate>Tue, 15 Dec 2026 15:01:17 GMT</pubDate>
     </item>
   </channel>

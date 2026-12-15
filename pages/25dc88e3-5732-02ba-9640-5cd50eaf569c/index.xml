@@ -12,7 +12,7 @@
 <published>true</published>
 <hideInMenu>false</hideInMenu>
 <created>1797346877</created>
-<updated>1797349150</updated>
+<updated>1797353571</updated>
 <files>
 </files>
 <overridePathauto>false</overridePathauto>
@@ -25,7 +25,7 @@
 </images>
 </metadata>
 <content><![CDATA[
-<p>The main project I worked on throughout the semester involved developing and additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites.</p>
+<p>The main project I worked on throughout the semester involved developing an additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites.</p>
 <p>While this functionality allows users to customize their websites, it also introduces additional security issues. Our goal was to make a mechanism that would require users to verify their identity again before performing certain sensitive operations rather than only relying on their existing session.&nbsp;</p>
 <p>Before we started crafting a solution, we needed to understand how authentication and authorization were handled throughout the HAX ecosystem. This involved reviewing the existing code, examining the OpenAPI spec, and researching how JSON Web Tokens (JWTs) were used in the application. We also needed to consider how different applications within the HAX ecosystem interacted with one another and where additional security controls could be worked in.</p>
 <p>This initial research helped me get a much stronger understanding of the HAX ecosystem and how session management worked over the web. It also showed how important it was to understand an application's existing architecture before trying to modify or improve its security mechanisms.&nbsp;</p>
