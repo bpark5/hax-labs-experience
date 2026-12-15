@@ -1,0 +1,70 @@
+{
+    "schema": "HAXCMS-FILE-SCHEMA-V1",
+    "site": "",
+    "generated": 1797353311,
+    "data": {
+        "path": "files",
+        "files": [
+            {
+                "uuid": "c5b52bd7-174d-3a4e-878c-4a1ab3687bef",
+                "path": "files/Nonce-Validation-Process-2026-12-15-164315.pdf",
+                "name": "Nonce-Validation-Process-2026-12-15-164315.pdf",
+                "mimetype": "application/pdf",
+                "size": 139436,
+                "dateCreated": 1797353050,
+                "fullUrl": "/app/278239a1c082668d/_sites/hax-labs-experience/files/Nonce-Validation-Process-2026-12-15-164315.pdf?t=1797353050",
+                "url": "files/Nonce-Validation-Process-2026-12-15-164315.pdf",
+                "width": 0,
+                "height": 0
+            },
+            {
+                "uuid": "4b15e30d-5208-5d68-994a-24f450093cec",
+                "path": "files/Nonce-Validation-Process-2026-12-15-164445.png",
+                "name": "Nonce-Validation-Process-2026-12-15-164445.png",
+                "mimetype": "image/png",
+                "size": 512003,
+                "dateCreated": 1797353093,
+                "fullUrl": "/app/278239a1c082668d/_sites/hax-labs-experience/files/Nonce-Validation-Process-2026-12-15-164445.png?t=1797353093",
+                "url": "files/Nonce-Validation-Process-2026-12-15-164445.png",
+                "width": 8192,
+                "height": 1529
+            },
+            {
+                "uuid": "2ae75e5c-0b45-4ad9-809b-7b70f59c2113",
+                "path": "files/Nonce-Validation-Process-2026-12-15-164639.png",
+                "name": "Nonce-Validation-Process-2026-12-15-164639.png",
+                "mimetype": "image/png",
+                "size": 888905,
+                "dateCreated": 1797353214,
+                "fullUrl": "/app/278239a1c082668d/_sites/hax-labs-experience/files/Nonce-Validation-Process-2026-12-15-164639.png?t=1797353214",
+                "url": "files/Nonce-Validation-Process-2026-12-15-164639.png",
+                "width": 8192,
+                "height": 2652
+            },
+            {
+                "uuid": "e7059c69-64dc-5935-a05f-b4ff9a8f59e4",
+                "path": "files/Nonce-Validation-Process-2026-12-15-164753.png",
+                "name": "Nonce-Validation-Process-2026-12-15-164753.png",
+                "mimetype": "image/png",
+                "size": 885766,
+                "dateCreated": 1797353281,
+                "fullUrl": "/app/278239a1c082668d/_sites/hax-labs-experience/files/Nonce-Validation-Process-2026-12-15-164753.png?t=1797353281",
+                "url": "files/Nonce-Validation-Process-2026-12-15-164753.png",
+                "width": 8191,
+                "height": 2488
+            },
+            {
+                "uuid": "8838ba50-5a85-2c0e-9257-8d6c7d9e9de8",
+                "path": "files/Screenshot-2026-12-15-at-11.48.20-AM.png",
+                "name": "Screenshot-2026-12-15-at-11.48.20-AM.png",
+                "mimetype": "image/png",
+                "size": 167034,
+                "dateCreated": 1797353310,
+                "fullUrl": "/app/278239a1c082668d/_sites/hax-labs-experience/files/Screenshot-2026-12-15-at-11.48.20-AM.png?t=1797353310",
+                "url": "files/Screenshot-2026-12-15-at-11.48.20-AM.png",
+                "width": 2288,
+                "height": 708
+            }
+        ]
+    }
+}

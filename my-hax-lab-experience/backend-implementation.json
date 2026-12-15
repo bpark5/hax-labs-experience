@@ -1,0 +1,24 @@
+{
+    "id": "36366686-4250-f436-fdaf-4f0aee38f10f",
+    "indent": 1,
+    "location": "pages/36366686-4250-f436-fdaf-4f0aee38f10f/index.json",
+    "slug": "my-hax-lab-experience/top-picksacross-the-usa",
+    "order": 2,
+    "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+    "title": "Top PicksAcross the USA",
+    "description": "Once we had our initial designed and workflow established, we began working out our solution into code.Much of this process involved developing and modifying API endpoints to support the generation an",
+    "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "created": 1797346877,
+        "updated": 1797350432,
+        "files": [],
+        "overridePathauto": false,
+        "linkTarget": "_self",
+        "locked": false,
+        "readtime": 1,
+        "videos": [],
+        "images": []
+    },
+    "content": "\n<p>Once we had our initial designed and workflow established, we began working out our solution into code.</p>\n<p>Much of this process involved developing and modifying API endpoints to support the generation and validation of short-lived tokens. We also worked with encrypted timestamps and expiration logic to establish a small window in which sensitive operations could occur.</p>\n<p>One of the more challenging aspects of this stage was figuring out how our proposed solution would interact with the existing HAX architecture. Rather than developing our own application from scratch, we need to understand how existing functions, endpoints, and application communicated with one another. This was the first time I'd had to develop code in this way, so it was a bit of a challenge.</p>\n<p>There were several points throughout this process where I ran into unfamiliar concepts or struggled to understand how different components interacted. I spent a lot of time asking questions, reviewing existing code, researching concepts, and troubleshooting implementation issues. I also utilized AI-assisted development tools, mainly OpenAI Codex, to help navigate the existing codebase. These tools helped me break down complex problems and better understand what questions I needed to ask to improve our solution.</p>\n<p>Although this process may have been challenging at times, it significantly improved my understanding of backend development and API security. I better understand how security mechanisms are implemented at the application level and why server-side validation is a key part of protecting sensitive information.&nbsp;</p>\n"
+}

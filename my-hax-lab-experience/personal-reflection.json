@@ -1,0 +1,24 @@
+{
+    "id": "00d5a559-245c-59a3-809f-7cb389294dcd",
+    "indent": 1,
+    "location": "pages/00d5a559-245c-59a3-809f-7cb389294dcd/index.json",
+    "slug": "my-hax-lab-experience/personal-reflection",
+    "order": 6,
+    "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+    "title": "Personal Reflection",
+    "description": "One of my biggest takeaways from my experience with HAX Lab was gaining a better understanding of cybersecurity from a developer's perspective.Throughout my cybersecurity coursework, I have mainly foc",
+    "metadata": {
+        "published": true,
+        "hideInMenu": false,
+        "created": 1797346877,
+        "updated": 1797352858,
+        "files": [],
+        "overridePathauto": false,
+        "linkTarget": "_self",
+        "locked": false,
+        "readtime": 1,
+        "videos": [],
+        "images": []
+    },
+    "content": "\n<p><font color=\"#dddddd\">One </font>of my biggest takeaways from my experience with HAX Lab was gaining a better understanding of cybersecurity from a developer's perspective.</p>\n<p>Throughout my cybersecurity coursework, I have mainly focused on identifying vulnerabilities, analyzing attacks, and recommending security controls. This internship allowed me to approach these concepts from a new perspective by going through the research, design, implementation, and testing of a new concept.</p>\n<p>Going into the internship, I didn't have much experience developing code s within an existing application, let alone a security mechanism. There were multiple times throughout the semester where I struggled to understand new concepts or figure out how different components of the application interacted. Asking questions and working through these challenges helped make me much more comfortable researching technical problems, collaborating with other, and working in an established codebase.&nbsp;</p>\n<p>Another valuable aspect of this internship was learning how to effectively incorporate AI-assisted development tools into my workflow. Rather than solely using AI to generate code, I also used it as a resource for understanding unfamiliar concepts, exploring potential solutions, and troubleshooting technical problems. This experience reinforced the importance of understanding the underlying logic of AI-generated solutions and validating their functionality rather than blindly relying on their outputs.</p>\n<p>While my long-term career interests aren't specifically focused on software development, this experience helped me gain a new appreciation for it. I also believe it's helped me become a more well-rounded cybersecurity student. Understanding how applications are developed and how security controls are implemented will help me be able to figure out and evaluate the systems I may be responsible for securing throughout my career.&nbsp;</p>\n<p>Overall, I'm very grateful for the opportunity to work at HAX Lab and look forward to building upon the knowledge and experience I've gained throughout the semester.&nbsp;</p>\n"
+}

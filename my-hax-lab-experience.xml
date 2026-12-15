@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>57ac5d3c-5db6-e3eb-58f9-5973a2f469a6</id>
+<indent>0</indent>
+<location>pages/57ac5d3c-5db6-e3eb-58f9-5973a2f469a6/index.xml</location>
+<slug>my-hax-lab-experience</slug>
+<order>0</order>
+<parent></parent>
+<title>My HAX Lab Experience</title>
+<description>Decoding the Bean.Exploring the science, the stories, and the perfect pours behind the world’s most popular fuel.Latest from the JournalThird Space: Why we build businesses in coffee shopsScience of B</description>
+<metadata>
+<published>true</published>
+<hideInMenu>false</hideInMenu>
+<created>1797346877</created>
+<updated>1797351431</updated>
+<overridePathauto>false</overridePathauto>
+<linkTarget>_self</linkTarget>
+<locked>false</locked>
+<readtime>1</readtime>
+<videos>
+</videos>
+<images>
+</images>
+<files>
+</files>
+</metadata>
+<content><![CDATA[
+<p data-font-size="s">Fall 2026 | Junior Security Researcher/Developer</p>
+<p>Brandon Park | Cybersecurity Analytics and Operations | Penn State</p>
+<p>During the Fall 2026 semester, I had the opportunity to work as a Junior Security Researcher/Developer with HAX Labs at Penn State. My goal entering the internship was to gain experience applying cybersecurity concepts to a real-world application and expanding my knowledge.&nbsp;</p>
+<p>Throughout the semester, I worked with other members of the HAX team to research, design, develop, and test within the HAX ecosystem. Much of the work I did was focused on improving authentication and authorization for privileged operations within HAX CMS.</p>
+<p>This experience allowed me to approach cybersecurity from a developer's perspective and gain a better understanding of how security concepts are designed and implemented within a real application.&nbsp;</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-1789710570"><b>Technologies and Concepts</b></h2>
+<ul><li>JavaScript and Node.js</li><li>Github</li><li>API Security</li><li>JSON Web Tokens (JWTs)</li><li>Encryption and nonce-based authorization</li><li>Automated security testing</li><li>Passkeys and WebAuthn</li></ul>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--1378584099"><b>Learn More About HAX</b></h2>
+<p><a href="https://hax.psu.edu">HAXTheWeb</a></p>
+<p><a href="https://github.com/haxtheweb">HAX GitHub Organization</a></p>
+<p><a href="https://browser.hax.cloud">Browser HAX</a></p>
+]]></content>
+</item>

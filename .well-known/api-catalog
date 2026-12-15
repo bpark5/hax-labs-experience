@@ -1,0 +1,32 @@
+{
+  "linkset": [
+    {
+      "anchor": "/app/278239a1c082668d/_sites/hax-labs-experience/",
+      "item": [
+        {
+          "href": "/app/278239a1c082668d/_sites/hax-labs-experience/x/api",
+          "rel": "service"
+        }
+      ],
+      "service-desc": [
+        {
+          "href": "/app/278239a1c082668d/_sites/hax-labs-experience/x/api/openapi.json?profile=public",
+          "type": "application/json",
+          "title": "Public profile: operations that work without logging in"
+        },
+        {
+          "href": "/app/278239a1c082668d/_sites/hax-labs-experience/x/api/openapi",
+          "type": "application/json"
+        },
+        {
+          "href": "/app/278239a1c082668d/_sites/hax-labs-experience/x/api/openapi.json",
+          "type": "application/json"
+        },
+        {
+          "href": "/app/278239a1c082668d/_sites/hax-labs-experience/x/api/openapi.yaml",
+          "type": "application/yaml"
+        }
+      ]
+    }
+  ]
+}

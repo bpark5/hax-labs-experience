@@ -1,0 +1,21 @@
+id: "25dc88e3-5732-02ba-9640-5cd50eaf569c"
+indent: 1
+location: pages/25dc88e3-5732-02ba-9640-5cd50eaf569c/index.yaml
+slug: my-hax-lab-experience/research-problem-identification
+order: 0
+parent: "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6"
+title: "Research & Problem Identification"
+description: "Four coffees I keep coming back to, what they taste like, and where to find them around State College.\t\t\t\t\t\tCoffee Type\t\t\tWhy I Love It\t\t\tSensory Notes\t\t\tWhere to Get It\t\t\t\t\t\t\t\t\tEthiopian Yirgacheffe\t"
+metadata:
+  published: true
+  hideInMenu: false
+  created: 1797346877
+  updated: 1797349150
+  files: []
+  overridePathauto: false
+  linkTarget: _self
+  locked: false
+  readtime: 1
+  videos: []
+  images: []
+content: "\n<p>The main project I worked on throughout the semester involved developing and additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites.</p>\n<p>While this functionality allows users to customize their websites, it also introduces additional security issues. Our goal was to make a mechanism that would require users to verify their identity again before performing certain sensitive operations rather than only relying on their existing session.&nbsp;</p>\n<p>Before we started crafting a solution, we needed to understand how authentication and authorization were handled throughout the HAX ecosystem. This involved reviewing the existing code, examining the OpenAPI spec, and researching how JSON Web Tokens (JWTs) were used in the application. We also needed to consider how different applications within the HAX ecosystem interacted with one another and where additional security controls could be worked in.</p>\n<p>This initial research helped me get a much stronger understanding of the HAX ecosystem and how session management worked over the web. It also showed how important it was to understand an application's existing architecture before trying to modify or improve its security mechanisms.&nbsp;</p>\n"

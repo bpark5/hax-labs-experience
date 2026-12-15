@@ -1,0 +1,33 @@
+# hax-labs-experience
+
+> Daily Roast, a coffee blog about beans, brewing and the places we drink it.
+
+HAXcms is a file-based CMS: authored pages and metadata are stored as portable files, not locked into a database-only workflow.
+The canonical site structure is `site.json`, represented in JSON Outline Schema (`id`, `parent`, `order`, `slug`, `location`, and `metadata`).
+Use HAX CLI and ecosystem tooling to maintain human-authored content while keeping machine-readable outputs synchronized.
+Managed files (feeds, search indexes, manifests, and this `llms.txt`) are generated artifacts and should be rebuilt by tooling.
+
+## Core resources
+- [site.json](/app/278239a1c082668d/_sites/hax-labs-experience/site.json): Canonical site manifest and navigation tree in JSON Outline Schema format.
+- [llms.txt](/app/278239a1c082668d/_sites/hax-labs-experience/llms.txt): LLM-oriented guide to this site and its machine-readable resources.
+- [llms-full.txt](/app/278239a1c082668d/_sites/hax-labs-experience/llms-full.txt): The whole site as one markdown document, in outline order.
+- [Whole site as HTML](/app/278239a1c082668d/_sites/hax-labs-experience/x/api/v1/site/export/html): Every page in one HTML document.
+- [AGENTS.md](/app/278239a1c082668d/_sites/hax-labs-experience/AGENTS.md): Instructions for AI agents working on this site's files.
+
+## Pages
+- [My HAX Lab Experience](/app/278239a1c082668d/_sites/hax-labs-experience/pages/57ac5d3c-5db6-e3eb-58f9-5973a2f469a6/index.md): Fall 2026 | Junior Security Researcher/Developer Brandon Park | Cybersecurity Analytics and Operations | Penn State During the Fall 2026 semester, I had the opportunity to work as a Junior Security Researcher/Developer with HAX Labs at…
+- [Research & Problem Identification](/app/278239a1c082668d/_sites/hax-labs-experience/pages/25dc88e3-5732-02ba-9640-5cd50eaf569c/index.md): The main project I worked on throughout the semester involved developing and additional layer of security for privileged operations within HAX CMS.
+- [Authorization Workflow Design](/app/278239a1c082668d/_sites/hax-labs-experience/pages/70e4ddde-34c8-1689-8ee3-c9c7dbacdb82/index.md): After researching exisiting security protocols, we began designing an additional authorization workflow for privileged operations.
+- [Backend Implementation](/app/278239a1c082668d/_sites/hax-labs-experience/pages/36366686-4250-f436-fdaf-4f0aee38f10f/index.md): Once we had our initial designed and workflow established, we began working out our solution into code.
+- [Authentication Component](/app/278239a1c082668d/_sites/hax-labs-experience/pages/f55208f1-67cf-c16e-60bf-b2883c94f29f/index.md): In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations.
+- [Testing & Refinement](/app/278239a1c082668d/_sites/hax-labs-experience/pages/f0232548-1c63-70fa-641e-a5aa87a80087/index.md): As development continued, testing became increasingly important.
+- [Passkeys & Next Steps](/app/278239a1c082668d/_sites/hax-labs-experience/pages/c2ca6b74-665e-0a14-0ccc-1452f1343227/index.md): Toward the end of the semester, we began exploring passkey as an alternative to tradiontional password-based authentication.
+- [Personal Reflection](/app/278239a1c082668d/_sites/hax-labs-experience/pages/00d5a559-245c-59a3-809f-7cb389294dcd/index.md): One of my biggest takeaways from my experience with HAX Lab was gaining a better understanding of cybersecurity from a developer's perspective.
+
+## Optional
+- [Search index](/app/278239a1c082668d/_sites/hax-labs-experience/lunrSearchIndex.json): Lunr corpus for quick full-text retrieval.
+- [RSS feed](/app/278239a1c082668d/_sites/hax-labs-experience/rss.xml): Site updates in RSS format.
+- [Atom feed](/app/278239a1c082668d/_sites/hax-labs-experience/atom.xml): Site updates in Atom format.
+- [Sitemap](/app/278239a1c082668d/_sites/hax-labs-experience/sitemap.xml): URL-level discovery map for the published site.
+- [Agent skills](/app/278239a1c082668d/_sites/hax-labs-experience/.well-known/agent-skills/index.json): Agent Skills discovery index (agentskills.io v0.2.0) listing skills that teach an agent how to read, author, audit, and remix this site.
+- [HAX skill catalog](https://raw.githubusercontent.com/haxtheweb/praw/stable/skills/index.json): Every HAX agent skill, maintained in PRAW; fetch skills this site does not ship from here.

@@ -1,0 +1,237 @@
+{
+    "id": "41ec147d-44b6-4ecc-aa9d-9f3896bca6da",
+    "title": "hax-labs-experience",
+    "author": "",
+    "description": "Daily Roast, a coffee blog about beans, brewing and the places we drink it.",
+    "license": "by-sa",
+    "metadata": {
+        "author": {
+            "image": "https://avatars.githubusercontent.com/u/179523902?v=4",
+            "name": "Brandon Park"
+        },
+        "site": {
+            "name": "hax-labs-experience",
+            "logo": "assets/future-traveler.png",
+            "settings": {
+                "lang": "en-US",
+                "publishPagesOn": true,
+                "canonical": true,
+                "pathauto": true
+            },
+            "created": 1797346877,
+            "updated": 1797353322,
+            "git": {
+                "vendor": "github",
+                "branch": "gh-pages"
+            }
+        },
+        "theme": {
+            "path": "@haxtheweb/clean-one/clean-one.js",
+            "name": "Clean One",
+            "thumbnail": "@haxtheweb/haxcms-elements/lib/theme-screenshots/theme-clean-one-thumb.jpg",
+            "description": "Start with a blank site using the Clean One",
+            "category": [
+                "Course"
+            ],
+            "hidden": false,
+            "terrible": false,
+            "element": "clean-one",
+            "variables": {
+                "icon": "maps:local-cafe",
+                "hexCode": "#3f51b5",
+                "cssVariable": "--simple-colors-default-theme-light-blue-7"
+            }
+        },
+        "node": {
+            "fields": {}
+        },
+        "platform": {}
+    },
+    "items": [
+        {
+            "id": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "indent": 0,
+            "location": "pages/57ac5d3c-5db6-e3eb-58f9-5973a2f469a6/index.html",
+            "slug": "my-hax-lab-experience",
+            "order": 0,
+            "parent": null,
+            "title": "My HAX Lab Experience",
+            "description": "Decoding the Bean.Exploring the science, the stories, and the perfect pours behind the world’s most popular fuel.Latest from the JournalThird Space: Why we build businesses in coffee shopsScience of B",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797351431,
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": [],
+                "files": []
+            }
+        },
+        {
+            "id": "25dc88e3-5732-02ba-9640-5cd50eaf569c",
+            "indent": 1,
+            "location": "pages/25dc88e3-5732-02ba-9640-5cd50eaf569c/index.html",
+            "slug": "my-hax-lab-experience/research-problem-identification",
+            "order": 0,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Research & Problem Identification",
+            "description": "Four coffees I keep coming back to, what they taste like, and where to find them around State College.\t\t\t\t\t\tCoffee Type\t\t\tWhy I Love It\t\t\tSensory Notes\t\t\tWhere to Get It\t\t\t\t\t\t\t\t\tEthiopian Yirgacheffe\t",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797349150,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
+            "id": "70e4ddde-34c8-1689-8ee3-c9c7dbacdb82",
+            "indent": 1,
+            "location": "pages/70e4ddde-34c8-1689-8ee3-c9c7dbacdb82/index.html",
+            "slug": "my-hax-lab-experience/authorization-workflow-design",
+            "order": 1,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Authorization Workflow Design",
+            "description": "After researching exisiting security protocols, we began designing an additional authorization workflow for privileged operations.Our solution involved using a short-lived, nonce-based authorization m",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797353322,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
+            "id": "36366686-4250-f436-fdaf-4f0aee38f10f",
+            "indent": 1,
+            "location": "pages/36366686-4250-f436-fdaf-4f0aee38f10f/index.html",
+            "slug": "my-hax-lab-experience/backend-implementation",
+            "order": 2,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Backend Implementation",
+            "description": "Once we had our initial designed and workflow established, we began working out our solution into code.Much of this process involved developing and modifying API endpoints to support the generation an",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797350432,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
+            "id": "f55208f1-67cf-c16e-60bf-b2883c94f29f",
+            "indent": 1,
+            "location": "pages/f55208f1-67cf-c16e-60bf-b2883c94f29f/index.html",
+            "slug": "my-hax-lab-experience/authentication-component",
+            "order": 3,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Authentication Component",
+            "description": "In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations.Using Jav",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797352338,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
+            "id": "f0232548-1c63-70fa-641e-a5aa87a80087",
+            "indent": 1,
+            "location": "pages/f0232548-1c63-70fa-641e-a5aa87a80087/index.html",
+            "slug": "my-hax-lab-experience/testing-refinement",
+            "order": 4,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Testing & Refinement",
+            "description": "As development continued, testing became increasingly important. We needed to evaluate not only whether our implementations functioned as intended, but also how they responded to unexpected inputs and",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797351859,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
+            "id": "c2ca6b74-665e-0a14-0ccc-1452f1343227",
+            "indent": 1,
+            "location": "pages/c2ca6b74-665e-0a14-0ccc-1452f1343227/index.html",
+            "slug": "my-hax-lab-experience/passkeys-next-steps",
+            "order": 5,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Passkeys & Next Steps",
+            "description": "Toward the end of the semester, we began exploring passkey as an alternative to tradiontional password-based authentication.This introduced me to WebAuthn and the use of public-key cryptography for au",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797352301,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
+            "id": "00d5a559-245c-59a3-809f-7cb389294dcd",
+            "indent": 1,
+            "location": "pages/00d5a559-245c-59a3-809f-7cb389294dcd/index.html",
+            "slug": "my-hax-lab-experience/personal-reflection",
+            "order": 6,
+            "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
+            "title": "Personal Reflection",
+            "description": "One of my biggest takeaways from my experience with HAX Lab was gaining a better understanding of cybersecurity from a developer's perspective.Throughout my cybersecurity coursework, I have mainly foc",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": 1797346877,
+                "updated": 1797352858,
+                "files": [],
+                "overridePathauto": false,
+                "linkTarget": "_self",
+                "locked": false,
+                "readtime": 1,
+                "videos": [],
+                "images": []
+            }
+        }
+    ],
+    "location": "/app/278239a1c082668d/_sites/hax-labs-experience/index.html"
+}

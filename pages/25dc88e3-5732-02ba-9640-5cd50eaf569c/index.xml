@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>25dc88e3-5732-02ba-9640-5cd50eaf569c</id>
+<indent>1</indent>
+<location>pages/25dc88e3-5732-02ba-9640-5cd50eaf569c/index.xml</location>
+<slug>my-hax-lab-experience/research-problem-identification</slug>
+<order>0</order>
+<parent>57ac5d3c-5db6-e3eb-58f9-5973a2f469a6</parent>
+<title>Research &amp; Problem Identification</title>
+<description>Four coffees I keep coming back to, what they taste like, and where to find them around State College.						Coffee Type			Why I Love It			Sensory Notes			Where to Get It									Ethiopian Yirgacheffe	</description>
+<metadata>
+<published>true</published>
+<hideInMenu>false</hideInMenu>
+<created>1797346877</created>
+<updated>1797349150</updated>
+<files>
+</files>
+<overridePathauto>false</overridePathauto>
+<linkTarget>_self</linkTarget>
+<locked>false</locked>
+<readtime>1</readtime>
+<videos>
+</videos>
+<images>
+</images>
+</metadata>
+<content><![CDATA[
+<p>The main project I worked on throughout the semester involved developing and additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites.</p>
+<p>While this functionality allows users to customize their websites, it also introduces additional security issues. Our goal was to make a mechanism that would require users to verify their identity again before performing certain sensitive operations rather than only relying on their existing session.&nbsp;</p>
+<p>Before we started crafting a solution, we needed to understand how authentication and authorization were handled throughout the HAX ecosystem. This involved reviewing the existing code, examining the OpenAPI spec, and researching how JSON Web Tokens (JWTs) were used in the application. We also needed to consider how different applications within the HAX ecosystem interacted with one another and where additional security controls could be worked in.</p>
+<p>This initial research helped me get a much stronger understanding of the HAX ecosystem and how session management worked over the web. It also showed how important it was to understand an application's existing architecture before trying to modify or improve its security mechanisms.&nbsp;</p>
+]]></content>
+</item>

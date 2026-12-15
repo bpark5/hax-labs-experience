@@ -1,0 +1,21 @@
+id: f55208f1-67cf-c16e-60bf-b2883c94f29f
+indent: 1
+location: pages/f55208f1-67cf-c16e-60bf-b2883c94f29f/index.yaml
+slug: my-hax-lab-experience/authentication-component
+order: 3
+parent: "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6"
+title: Authentication Component
+description: "In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations.Using Jav"
+metadata:
+  published: true
+  hideInMenu: false
+  created: 1797346877
+  updated: 1797352338
+  files: []
+  overridePathauto: false
+  linkTarget: _self
+  locked: false
+  readtime: 1
+  videos: []
+  images: []
+content: "\n<p>In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations.</p>\n<p>Using JavaScript and HAX components, we began developing a reusable web component named haxcms-settings-panel. The component was initially designed independently of the larger application, which allowed us to test and refine its functionality before me implemented it.</p>\n<p>Throughout the development process, I worked on several aspects of this component. Some of these include:</p>\n<ul><li>Supporting required and optional authentication workflows</li><li>Handling authentication requests and server responses</li><li>Implementing password visibility requests</li><li>Implementing the HAX code-editor for website customization</li><li>Providing error messages and user feedback</li><li>Cancelling pending requests</li><li>Improving keyboard navigation and accessibility</li><li>Preventing unnecessary exposure of sensitive information</li></ul>\n<p>As development progressed, we ran into several additional scenarios we needed to consider. These included how the component should react when a user closes it during a request, how different errors should communicated, and how keyboard focus should be managed. We had to consider not only issues with the flow of data between front and backend, but ensuring the code users entered would be safe to insert into their HAXsites.</p>\n<p>Developing this component helped me understand the importance of balancing security with functionality and usability. Implementing our mechanism required consideration of not only how it protects the application, but also how users are going to interact with it.</p>\n<h2 data-style-guide=\"headline\" data-design-treatment=\"vert\" data-primary=\"8\" data-padding=\"xs\" data-border-radius=\"xs\"><b>Project Repository</b></h2>\n<p><a href=\"https://github.com/bpark5/haxcms-settings-panel\">HAX CMS Settings Panel - Github</a></p>\n<p><b></b></p>\n"

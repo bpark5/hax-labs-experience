@@ -1,0 +1,101 @@
+# hax-labs-experience
+
+> Daily Roast, a coffee blog about beans, brewing and the places we drink it.
+
+## My HAX Lab Experience
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience
+
+<p data-font-size="s">Fall 2026 | Junior Security Researcher/Developer</p>
+<p>Brandon Park | Cybersecurity Analytics and Operations | Penn State</p>
+<p>During the Fall 2026 semester, I had the opportunity to work as a Junior Security Researcher/Developer with HAX Labs at Penn State. My goal entering the internship was to gain experience applying cybersecurity concepts to a real-world application and expanding my knowledge.&nbsp;</p>
+<p>Throughout the semester, I worked with other members of the HAX team to research, design, develop, and test within the HAX ecosystem. Much of the work I did was focused on improving authentication and authorization for privileged operations within HAX CMS.</p>
+<p>This experience allowed me to approach cybersecurity from a developer's perspective and gain a better understanding of how security concepts are designed and implemented within a real application.&nbsp;</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-1789710570"><b>Technologies and Concepts</b></h2>
+<ul><li>JavaScript and Node.js</li><li>Github</li><li>API Security</li><li>JSON Web Tokens (JWTs)</li><li>Encryption and nonce-based authorization</li><li>Automated security testing</li><li>Passkeys and WebAuthn</li></ul>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--1378584099"><b>Learn More About HAX</b></h2>
+<p><a href="https://hax.psu.edu">HAXTheWeb</a></p>
+<p><a href="https://github.com/haxtheweb">HAX GitHub Organization</a></p>
+<p><a href="https://browser.hax.cloud">Browser HAX</a></p>
+
+## Research & Problem Identification
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/research-problem-identification
+
+<p>The main project I worked on throughout the semester involved developing and additional layer of security for privileged operations within HAX CMS. Specifically, I helped develop the ability for users to inject custom JavaScript and CSS into their websites.</p>
+<p>While this functionality allows users to customize their websites, it also introduces additional security issues. Our goal was to make a mechanism that would require users to verify their identity again before performing certain sensitive operations rather than only relying on their existing session.&nbsp;</p>
+<p>Before we started crafting a solution, we needed to understand how authentication and authorization were handled throughout the HAX ecosystem. This involved reviewing the existing code, examining the OpenAPI spec, and researching how JSON Web Tokens (JWTs) were used in the application. We also needed to consider how different applications within the HAX ecosystem interacted with one another and where additional security controls could be worked in.</p>
+<p>This initial research helped me get a much stronger understanding of the HAX ecosystem and how session management worked over the web. It also showed how important it was to understand an application's existing architecture before trying to modify or improve its security mechanisms.&nbsp;</p>
+
+## Authorization Workflow Design
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authorization-workflow-design
+
+<p>After researching exisiting security protocols, we began designing an additional authorization workflow for privileged operations.</p>
+<p>Our solution involved using a short-lived, nonce-based authorization mechanism. Following additional user authentication (like entering a password), a temporary authentication token would allow the user to perform a sensitive operation in a limited amomumt of time.&nbsp;</p>
+<p>A large portion of this stage involved creating workflow diagrams to map out how the information would travel between the client and server. We needed to figure out where authentication would occur, how authorization tokens would be generated, and how those tokens would be validated before allowing an operation to continue. Throughout the design process, we repeatedly revised and refined our designs as we got a better understanding of the existing architecture and found additional security considerations.</p>
+<p>This portion of the project helped me connect to concepts I've learned in class and introduced me to new ones. Some of the included:</p>
+<ul><li>Step-up authentication</li><li>Nonce-based authorization</li><li>Token encryption</li><li>Encryption and decryption</li><li>Server-side validation</li><li>Client-server communication</li></ul>
+<p>One of my biggest takeaways from this stage was how much researching and planning actually go into designing a security mechanism before implementation begins. This was probably the stage that took us the longest because we kept identifying potential challenges and helped us better understand how our individual components would interact with the whole system.</p>
+
+## Backend Implementation
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/backend-implementation
+
+<p>Once we had our initial designed and workflow established, we began working out our solution into code.</p>
+<p>Much of this process involved developing and modifying API endpoints to support the generation and validation of short-lived tokens. We also worked with encrypted timestamps and expiration logic to establish a small window in which sensitive operations could occur.</p>
+<p>One of the more challenging aspects of this stage was figuring out how our proposed solution would interact with the existing HAX architecture. Rather than developing our own application from scratch, we need to understand how existing functions, endpoints, and application communicated with one another. This was the first time I'd had to develop code in this way, so it was a bit of a challenge.</p>
+<p>There were several points throughout this process where I ran into unfamiliar concepts or struggled to understand how different components interacted. I spent a lot of time asking questions, reviewing existing code, researching concepts, and troubleshooting implementation issues. I also utilized AI-assisted development tools, mainly OpenAI Codex, to help navigate the existing codebase. These tools helped me break down complex problems and better understand what questions I needed to ask to improve our solution.</p>
+<p>Although this process may have been challenging at times, it significantly improved my understanding of backend development and API security. I better understand how security mechanisms are implemented at the application level and why server-side validation is a key part of protecting sensitive information.&nbsp;</p>
+
+## Authentication Component
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/authentication-component
+
+<p>In addition to developing the backend workflow, we needed to create an interface that would allow users to perform the additional authentication needed before performing sensitive operations.</p>
+<p>Using JavaScript and HAX components, we began developing a reusable web component named haxcms-settings-panel. The component was initially designed independently of the larger application, which allowed us to test and refine its functionality before me implemented it.</p>
+<p>Throughout the development process, I worked on several aspects of this component. Some of these include:</p>
+<ul><li>Supporting required and optional authentication workflows</li><li>Handling authentication requests and server responses</li><li>Implementing password visibility requests</li><li>Implementing the HAX code-editor for website customization</li><li>Providing error messages and user feedback</li><li>Cancelling pending requests</li><li>Improving keyboard navigation and accessibility</li><li>Preventing unnecessary exposure of sensitive information</li></ul>
+<p>As development progressed, we ran into several additional scenarios we needed to consider. These included how the component should react when a user closes it during a request, how different errors should communicated, and how keyboard focus should be managed. We had to consider not only issues with the flow of data between front and backend, but ensuring the code users entered would be safe to insert into their HAXsites.</p>
+<p>Developing this component helped me understand the importance of balancing security with functionality and usability. Implementing our mechanism required consideration of not only how it protects the application, but also how users are going to interact with it.</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs"><b>Project Repository</b></h2>
+<p><a href="https://github.com/bpark5/haxcms-settings-panel">HAX CMS Settings Panel - Github</a></p>
+<p><b></b></p>
+
+## Testing & Refinement
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/testing-refinement
+
+<p>As development continued, testing became increasingly important. We needed to evaluate not only whether our implementations functioned as intended, but also how they responded to unexpected inputs and user behaviors.</p>
+<p>I utilized OpenAI Codex to assist in generating and expanding an automated testing suite containing approximately 1,400 negative security test cases. I directed the testing process by identifying areas that needed to be evaluated, running the automated tests, reviewing the results, and performing additional manual testing to verify functionality. This process helped me understand both the benefits and limitations of AI-assisted development, particularly the importance of validating generated code and test results.</p>
+<p>I worked on several refinements, including:</p>
+<ul><li>Removing unnecessary logging of sensitive information</li><li>Improving error handling</li><li>Cancelling pending request where appropriate</li><li>Preventing cancelled requests from affecting the component</li><li>Improving keyboard navigation and focus management</li><li>Updating project documentation</li></ul>
+<p>This stage of the project reinforced the importance of validating security controls rather than assuming they are effective just because they've been implemented. It also helped me gain a better understanding of how iterative software development is. Testing, finding issues, making improvements, and retesting are key parts of the feedback loop that comes along with making reliable and secure applications.</p>
+
+## Passkeys & Next Steps
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/passkeys-next-steps
+
+<p>Toward the end of the semester, we began exploring passkey as an alternative to tradiontional password-based authentication.</p>
+<p>This introduced me to WebAuthn and the use of public-key cryptography for authentication. Unlike password authentication, passkeys use cryptographic credentials to verify a user's identity without requiring a password.&nbsp;</p>
+<p>I began experimenting with a passkey demo to better understand how the authentication process worked before exploring how this could be incorporated into our authentication workflow and HAX's initial login screen. This gave me an opportunity&nbsp; to build upon the authentication and authorization concepts I had worked with throughout the semester while learning about more modern approaches to securing user accounts.&nbsp;</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Next Steps</h2>
+<p>Several aspects of this are still being developed, such as:</p>
+<ul><li>Continuing the integration of passkey authentication<br></li>
+<li>Integrating the authentication component into HAX<br></li>
+<li>Continuing to refine the authorization workflow<br></li>
+<li>Performing additional security and functionality testing<br></li>
+<li>Addressing issues found throughout integration<br></li>
+</ul>
+<p>While this project isn't fully implemented, the work I completed established a foundation for continued development of the mechanisms within the HAX ecosystem.</p>
+
+## Personal Reflection
+
+Source: /app/048cc65b1f03e269/_sites/hax-labs-experience/my-hax-lab-experience/personal-reflection
+
+<p><font color="#dddddd">One </font>of my biggest takeaways from my experience with HAX Lab was gaining a better understanding of cybersecurity from a developer's perspective.</p>
+<p>Throughout my cybersecurity coursework, I have mainly focused on identifying vulnerabilities, analyzing attacks, and recommending security controls. This internship allowed me to approach these concepts from a new perspective by going through the research, design, implementation, and testing of a new concept.</p>
+<p>Going into the internship, I didn't have much experience developing code s within an existing application, let alone a security mechanism. There were multiple times throughout the semester where I struggled to understand new concepts or figure out how different components of the application interacted. Asking questions and working through these challenges helped make me much more comfortable researching technical problems, collaborating with other, and working in an established codebase.&nbsp;</p>
+<p>Another valuable aspect of this internship was learning how to effectively incorporate AI-assisted development tools into my workflow. Rather than solely using AI to generate code, I also used it as a resource for understanding unfamiliar concepts, exploring potential solutions, and troubleshooting technical problems. This experience reinforced the importance of understanding the underlying logic of AI-generated solutions and validating their functionality rather than blindly relying on their outputs.</p>
+<p>While my long-term career interests aren't specifically focused on software development, this experience helped me gain a new appreciation for it. I also believe it's helped me become a more well-rounded cybersecurity student. Understanding how applications are developed and how security controls are implemented will help me be able to figure out and evaluate the systems I may be responsible for securing throughout my career.&nbsp;</p>
+<p>Overall, I'm very grateful for the opportunity to work at HAX Lab and look forward to building upon the knowledge and experience I've gained throughout the semester.&nbsp;</p>
