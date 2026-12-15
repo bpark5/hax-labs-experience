@@ -2,7 +2,7 @@
     "id": "41ec147d-44b6-4ecc-aa9d-9f3896bca6da",
     "title": "hax-labs-experience",
     "author": "",
-    "description": "Daily Roast, a coffee blog about beans, brewing and the places we drink it.",
+    "description": "A retrospective of my Fall 2026 internship with HAX Lab at Penn State.",
     "license": "by-sa",
     "metadata": {
         "author": {
@@ -29,7 +29,7 @@
             "path": "@haxtheweb/clean-one/clean-one.js",
             "name": "Clean One",
             "thumbnail": "@haxtheweb/haxcms-elements/lib/theme-screenshots/theme-clean-one-thumb.jpg",
-            "description": "Start with a blank site using the Clean One",
+            "description": "An overview of my experience as a Junior Security Researcher/Developer with HAX Lab at Penn State during Fall 2026.",
             "category": [
                 "Course"
             ],
@@ -56,7 +56,7 @@
             "order": 0,
             "parent": null,
             "title": "My HAX Lab Experience",
-            "description": "Decoding the Bean.Exploring the science, the stories, and the perfect pours behind the world’s most popular fuel.Latest from the JournalThird Space: Why we build businesses in coffee shopsScience of B",
+            "description": "Researching existing authentication and authorization mechanisms and identifying security considerations for privileged operations within HAX CMS.",
             "metadata": {
                 "published": true,
                 "hideInMenu": false,
