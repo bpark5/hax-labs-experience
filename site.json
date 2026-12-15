@@ -79,7 +79,7 @@
             "order": 0,
             "parent": "57ac5d3c-5db6-e3eb-58f9-5973a2f469a6",
             "title": "Research & Problem Identification",
-            "description": "Four coffees I keep coming back to, what they taste like, and where to find them around State College.\t\t\t\t\t\tCoffee Type\t\t\tWhy I Love It\t\t\tSensory Notes\t\t\tWhere to Get It\t\t\t\t\t\t\t\t\tEthiopian Yirgacheffe\t",
+            "description": "Researching existing authentication and authorization mechanisms and identifying security considerations for privileged operations within HAX CMS.",
             "metadata": {
                 "published": true,
                 "hideInMenu": false,
